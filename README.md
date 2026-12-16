@@ -1,11 +1,37 @@
-# LILYGO Screen‑4.7‑S3 V2.4 case (P10)
+<h1 align="center">LILYGO Screen‑4.7‑S3 case</h1>
 
-A parametric, 3D-printable case for the **LILYGO T5 4.7" e‑paper Screen‑4.7‑S3 V2.4 (Basic)** with a replaceable Ø 19 × 70 mm cell. It holds the board behind the display window, exposes USB‑C, microSD and the RST / BOOT / IO21 buttons, and has a sliding lid for swapping the cell without opening the case.
+<p align="center">
+  <b>A parametric, 3D-printable enclosure for the LILYGO T5 4.7" e‑paper board,<br>
+  with a battery you can swap without opening the case.</b>
+</p>
 
-- **Outer size:** 131.20 × 72.17 × 36.45 mm
-- **Fasteners:** 4× M3 × 12 mm, 10× ST 2 × 6 mm
-- **Print:** 14 parts, 0.4 mm nozzle, 0.16 mm layers, PLA or PETG, about 4.5 h for the case and test print on a Bambu Lab P1S
-- **Status:** design verified in software only (volume interference and motion checks, STEP re-import). A physical print and fit test on a real board has not been done yet.
+<p align="center">
+  <img src="docs/MakerWorld-EN/01-front-view.png" alt="Front view of the P10 enclosure" width="720">
+</p>
+
+<p align="center">
+  <img alt="License: CC BY-SA 4.0" src="https://img.shields.io/badge/license-CC%20BY--SA%204.0-lightgrey">
+  <img alt="Made with build123d" src="https://img.shields.io/badge/CAD-build123d-0d7c80">
+  <img alt="Printer: Bambu Lab P1S" src="https://img.shields.io/badge/printer-Bambu%20Lab%20P1S-2ea44f">
+</p>
+
+Your e‑paper display deserves better than a bare PCB. This case holds the **Screen‑4.7‑S3 V2.4 (Basic)** board behind a precisely cut window, keeps USB‑C, microSD and the **RST / BOOT / IO21** buttons within reach, and fits a replaceable **Ø 19 × 70 mm** cell under a sliding lid.
+
+## Highlights
+
+- **Compact:** 131.20 × 72.17 × 36.45 mm including the button plungers.
+- **Swappable battery:** a latching sliding lid at the back, with the metal contact plates held in printed seats.
+- **Fully parametric:** change the cell size, clearances or window in one Python file and re-run the checks.
+- **Checked, not guessed:** about 7,800 volume interference and motion checks cover buttons, lid, cell insertion, USB and microSD access.
+- **Printable at home:** 14 parts, 0.4 mm nozzle, 0.16 mm layers, PLA or PETG, about 4 h on a Bambu Lab P1S. A small test plate checks the contact fit first.
+- **Simple hardware:** 4× M3 × 12 mm and 10× ST 2 × 6 mm screws.
+- **Well documented:** an illustrated assembly guide, labelled images and design notes.
+
+<p align="center">
+  <img src="docs/MakerWorld-EN/03-exploded-assembly.png" alt="Exploded assembly" width="640">
+</p>
+
+> **Status:** verified in software only (interference and motion checks, STEP re-import). A physical print and fit test on a real board has not been done yet. Print the test plate first.
 
 ## Quick start
 
