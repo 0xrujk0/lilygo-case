@@ -5,8 +5,7 @@ The case, including the three buttons, measures **131.20 × 72.17 × 36.45 mm**.
 | File | Use |
 |---|---|
 | [English assembly guide (PDF, 5 A4 pages)](P10-Assembly-Guide-EN.pdf) · [12 standalone images](MakerWorld-EN) | Plate fitting, wiring, board and key placement, screw map and cell replacement. |
-| [Bambu Studio project for P1S](../export/LILYGO-P10-Bambu-P1S-0.4-PETG.3mf) | Two pre-sliced plates, with all editable objects, profiles, orientations and supports. |
-| [Standalone front frame for P1S](../export/LILYGO-P10-Frame-Bambu-P1S-0.4-PETG.3mf) | Can be printed on its own, for example to test the window. About 51 min and 18.45 g of PETG. |
+| [Bambu Studio project for P1S](../export/LILYGO-P10-Bambu-P1S-0.4.3mf) | Two plates with all editable objects, profiles, orientations and supports. |
 | [STEP assembly](../export/LILYGO-Screen-4.7-S3-V2.4-Basic-P10.step) | Closed case for FreeCAD. Separate groups for printed parts, board, battery with contacts, and screws. |
 | [build123d source](../case.py) · [views source](../views.py) | Editable dimensions, the model, motion checks and a fresh export. |
 | [14 printed parts](../export/STL) · [5 test-print files](../export/test-print) | Every STL is in mm and in its print orientation. |
@@ -70,18 +69,16 @@ The contacts have measured bases of **11 × 12 mm**. The total thickness of the 
 
 ## Printing and the test print
 
-**On a P1S, open the 3MF in Bambu Studio as a project.** It is set for a 0.4 mm nozzle, a Textured PEI Plate and one spool of Generic PETG. In the preview you can select one plate and use *Print plate*. After changing the filament or profile, use *Slice plate*. [P1S project](../export/LILYGO-P10-Bambu-P1S-0.4-PETG.3mf)
+**On a P1S, open the 3MF in Bambu Studio as a project.** It contains two plates and all editable objects with their print orientations and supports. It is set for a 0.4 mm nozzle, a Textured PEI Plate, Bambu PLA Matte and the 0.16mm Optimal profile (0.16 mm layers, 0.20 mm first layer, three walls, 20 % Gyroid infill). Slice it in Bambu Studio and adjust filament and profile to your needs. [P1S project](../export/LILYGO-P10-Bambu-P1S-0.4.3mf)
 
-| Plate | Parts | Time per Bambu Studio | PETG |
-|---|---|---:|---:|
-| 01 – Test print | Base, bridge, RST and both contact clips. | 43 min | 7.9 g |
-| 02 – P10 case | Frame, back, lid, well, guide, three keys, four PCB clips and both contact clips. | 4 h 03 min | 100.45 g |
-
-The project uses a **0.16 mm** layer, a **0.20 mm** first layer, three Arachne walls, five top and four bottom layers and **20 % Gyroid infill**. The Generic PETG profile sets **255 °C nozzle and 70 °C bed**. Speeds come from the system process 0.16mm Optimal for the P1S: 200 mm/s for outer walls, 300 mm/s for inner walls, 330 mm/s for sparse infill and 50 mm/s for first-layer outlines. The Generic PETG profile limits volumetric flow to 12 mm³/s. The speed reached on short paths also depends on acceleration and cooling. Supports of the same PETG sit under small overhangs of the frame, on the back, the well and the keys. The frame, well, keys and PCB clips have an outer brim. All objects are stored in their original print orientation. Both plates were reloaded from the final 3MF and sliced in Bambu Studio 2.9.1.70. [Process 0.16mm Optimal in the Bambu Studio sources](https://github.com/bambulab/BambuStudio/blob/master/resources/profiles/BBL/process/0.16mm%20Optimal%20%40BBL%20X1C.json) · [Generic PETG material](https://github.com/bambulab/BambuStudio/blob/master/resources/profiles/BBL/filament/Generic%20PETG%20%40base.json)
+| Plate | Parts |
+|---|---|
+| 01 – Test print | Base, bridge, RST and both contact clips. |
+| 02 – P10 case | Frame, back, lid, well, guide, three keys, four PCB clips and both contact clips. |
 
 For the contact test, print plate 1 on its own. The base is about **36 × 37.7 × 19.03 mm**. Add the bridge, the RST key and the + and − clips. Assembly needs six ST 2 × 6 mm screws, which you can reuse on the case afterwards. Insert both plates with their raised ears, fit the clips and try pressing and release. The marks next to the negative contact show the free, seated and insertion positions of the spring. The longest mark shows the position with the cell. On the test mandrel of the key, check the 0.22 mm rest clearance and the travel of 0.46 mm to the stop. Electrical switching is tested with the board. [Coupon files](../export/test-print)
 
-The STL files are oriented for **PETG, a 0.4 mm nozzle and a 0.16 mm layer**. Use three perimeters for walls. Clean burrs from guides and grooves after printing.
+The STL files are oriented for **a 0.4 mm nozzle and a 0.16 mm layer** (PLA or PETG). Use three perimeters for walls. Clean burrs from guides and grooves after printing.
 
 | Part | Orientation and supports |
 |---|---|
@@ -106,7 +103,7 @@ The STL files are oriented for **PETG, a 0.4 mm nozzle and a 0.16 mm layer**. Us
 
 ## Verification and re-export
 
-The check compares solid volumes in the closed assembly with an intersection threshold of 0.00001 mm³. It covers the three keys to the mechanical stop and RST and BOOT held at the same time, unlocking and the whole straight lid path, plate insertion and 69 cell insertion positions with tilting from 21°. USB is tested with both the metal and the plastic part of the cable. For microSD, the straight card path, the push-in and access with two grip gauges are tested. The STEP file passed a re-import through OpenCascade. The local FreeCAD stopped at startup because of a Qt library. These are software checks. The real spring force, glass position, seating heights and the click of the fitted microswitches will be confirmed by assembly. [Slicer path check](../export/checks-slicer.txt) · [Motion check results](../export/checks.txt) · [Printability and STEP import](../export/checks-fdm.txt)
+The check compares solid volumes in the closed assembly with an intersection threshold of 0.00001 mm³. It covers the three keys to the mechanical stop and RST and BOOT held at the same time, unlocking and the whole straight lid path, plate insertion and 69 cell insertion positions with tilting from 21°. USB is tested with both the metal and the plastic part of the cable. For microSD, the straight card path, the push-in and access with two grip gauges are tested. The STEP file passed a re-import through OpenCascade. The local FreeCAD stopped at startup because of a Qt library. These are software checks. The real spring force, glass position, seating heights and the click of the fitted microswitches will be confirmed by assembly. [Motion check results](../export/checks.txt) · [Printability and STEP import](../export/checks-fdm.txt)
 
 Dimensions and clearances are at the start of the file. ZONE_X0, ZONE_X1, ZONE_D0 and ZONE_D1 set the position of the lowest floor. CELL_LENGTH and CELL_DIAMETER set the cell size. PLUS_BASE_*, MINUS_BASE_* and *_TOTAL_* set the contacts including their working compression. Guide grooves are the thickness of the specific plate plus twice CONTACT_SLOT_CLEARANCE. CONTACT_EDGE_CLEARANCE sets the side clearance of the base. CONTACT_WINDOW_WIDTH sets the width of the U opening, and TAB_FACE_CLEARANCE and TAB_EDGE_CLEARANCE set the free space around the solder tab. BUTTON_REST_GAP sets the gap in front of the microswitch and BUTTON_GUIDE_CLEARANCE the clearance in the guide. The lid has LID_SIDE_CLEARANCE = 0.25 mm per side and LID_HEIGHT_CLEARANCE = 0.22 mm. Running the script with `--check` recomputes the collisions after any edit.
 

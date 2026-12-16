@@ -1,6 +1,6 @@
 P10 · FDM check and STEP re-import check
 
-PETG, FDM, 0.40 mm nozzle, 0.16 mm layer height. STL units are millimetres.
+FDM, 0.40 mm nozzle, 0.16 mm layer height. STL units are millimetres.
 Each file was checked in its print orientation with cad 0.11.17 (stl dfm).
 Every edge of the binary mesh was also checked. Exactly two oppositely oriented faces use it.
 
