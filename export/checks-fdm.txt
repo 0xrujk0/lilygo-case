@@ -1,0 +1,35 @@
+P10 · FDM check and STEP re-import check
+
+PETG, FDM, 0.40 mm nozzle, 0.16 mm layer height. STL units are millimetres.
+Each file was checked in its print orientation with cad 0.11.17 (stl dfm).
+Every edge of the binary mesh was also checked. Exactly two oppositely oriented faces use it.
+
+Part                       Status Triangles      Warnings
+01_frame                   OK     4872          overhang_angle
+02_back                    OK     16842         bridge_length, gap, knife_edge, overhang_angle
+03_lid                     OK     1640          —
+04_guide                   OK     1188          —
+05_battery_well            OK     7826          gap, overhang_angle
+BOOT_IO0                   OK     560           gap, overhang_angle
+IO21                       OK     560           gap, overhang_angle
+RST                        OK     560           gap, overhang_angle
+clip_PCB_1                 OK     520           —
+clip_PCB_2                 OK     520           —
+clip_PCB_3                 OK     520           —
+clip_PCB_4                 OK     520           —
+clip_minus                 OK     1060          —
+clip_plus                  OK     1092          —
+coupon                     OK     4468          gap
+coupon_bridge              OK     2100          —
+
+14 assembly parts and two separate coupon parts were checked. Three coupon files are copies of the series parts.
+On the back, the rail and recess show local overhangs and a bridge up to 28.1 mm long. Support them from the accessible side.
+On the well, locally support the raised ends, the local plug undercut, the mounting ears and the overhangs near the bottom groove.
+On the frame, check the overhangs of the PCB supports and the roof of the USB opening. On the keys, support the nose and collar as needed.
+An OK result allows the listed warnings. The fit of small grooves, engraved marks and the flexible tongue depends on the printer.
+
+The STEP AP214 file was re-imported through OpenCascade. The four named groups hold 14 printed parts, 16 electronics solids,
+7 solids for the cell, contacts, wires, ribbon and card, and 14 screws. All 51 solids are geometrically valid.
+After import, the envelope of the printed parts is 131.20 × 72.17 × 36.45 mm. The board outline, the three switch axes, USB, the cell projection, the service latch and the floor area of 1440 mm² were also measured back.
+The local FreeCAD stopped at startup on the NEON processor check in the Qt library. The assembly was verified by re-importing the STEP and in a CAD viewer.
+No physical print or test on an actual board has been done.

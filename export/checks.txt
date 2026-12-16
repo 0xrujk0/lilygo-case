@@ -1,0 +1,29 @@
+P10 - Screen-4.7-S3 V2.4 Basic / DXF template and actual cell
+Assembly: 14 printed parts, 51 solids including references.
+Lid flush with the back; depth to the top face of the divider 23.90 mm. Floor 4.50 mm above the PCB, lowest part in the zone 72.00 x 20.00 mm.
+M3 x 12: pilot 2.50 mm, clearance 3.35 mm, access 6.40 mm, engagement 4.36 mm.
+Actual cell projection x 44.00..114.00, d 20.50..39.50. Centre 79.00 / 30.00; between the rear faces of the plates 77.90 mm. Measured free length 79.00 mm.
+Continuous vertical entry into the empty frame: PCB at both lengths against both stops, both flex cables, glass, USB-C, microSD, switches and PCB seating.
+PCB DXF 118.12 x 63.12 and measured length 118.40 mm against both stops.
+PDF zone: height section z1=3.25, z2=4.50, g=1.25 mm for the modelled seating.
+plugged white connector: height section z1=7.40, z2=8.50, g=1.10 mm for the modelled seating.
+REF_GPIO_clearance / well: smallest 3D distance 6.356 mm for the given envelope.
+REF_JST_with_plug / well: smallest 3D distance 0.850 mm for the given envelope.
+REF_JST_lead_bend / well: smallest 3D distance 1.100 mm for the given envelope.
+REF_power / well: smallest 3D distance 1.250 mm for the given envelope.
+REF_driver / well: smallest 3D distance 1.250 mm for the given envelope.
+GPIO: from top to inner face of rear wall 12.60 mm.
+Wire +: x=119.90 mm, d=17.86 mm; bore 2.60 mm on the button side.
+Wire -: x=33.20 mm, d=17.86 mm; bore 2.60 mm on the button side.
+Two 1.4 mm routes in the channel; 11 positions of each plate inserted into the separate well.
+RST: gap 0.220, stop 0.460, switch travel 0.240 mm.
+BOOT_IO0: gap 0.220, stop 0.460, switch travel 0.240 mm.
+IO21: gap 0.220, stop 0.460, switch travel 0.240 mm.
+Window 102.88 x 58.52 mm, upper and lower mask +1.00 mm inset. PCB seating +1.00 mm from the front face.
+RST+BOOT together: two separate gauges 8.4 mm wide. Smallest glass/frame distance 0.612 mm.
+Lid: continuous straight path in the unlocked position, 9 latch positions at each end; service shift 83.80 mm.
+Cell: 69 positions, tilt 21 deg, spring projection 10.60 -> 5.20 -> 6.00 mm.
+USB: metal and plastic path; SD: whole card path, 10 mm push-in and two 9.2 mm grip gauges. Opening for the card centre from x=60.00 to 61.65.
+Coupon: two identical seats as in the large part, unpressed contacts, clips, guide and RST.
+Both poles in the finished well and the coupon: continuous vertical path of the whole base, both ears and tongues. U opening 5.80 mm continues through the clip. Side guide grooves 1.10 / 1.10 mm. Verified: both corners retained, no supports.
+Volume checks including pairs with separate envelopes: 7861. Threshold 0.00001 mm3.

@@ -1,0 +1,7 @@
+P10 · Bambu Studio · P1S, 0.4 mm, Textured PEI Plate, Generic PETG
+Standalone frame: 51 min 17 s, 18.45 g. The frame mesh and support painting are identical in both projects.
+Full project: plate 1, test parts, 43 min 12 s and 7.86 g. Plate 2, 14 case parts, 4 h 02 min 38 s and 100.45 g.
+Both projects were reopened and sliced again. All 19 meshes were compared with the exported STL files and the print paths on the bed were checked.
+
+Nominal window 102.88 × 58.52 mm. The narrowest part of the chamfer in the STL measured 102.909 × 58.549 mm.
+STEP re-import: seated PCB surface 6.05 mm from the front face, USB axis 10.55 mm from the face.
