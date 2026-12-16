@@ -4,7 +4,7 @@ A parametric, 3D-printable case for the **LILYGO T5 4.7" e‑paper Screen‑4.7�
 
 - **Outer size:** 131.20 × 72.17 × 36.45 mm
 - **Fasteners:** 4× M3 × 12 mm, 10× ST 2 × 6 mm
-- **Print:** 14 parts, 0.4 mm nozzle, 0.16 mm layers, PLA or PETG
+- **Print:** 14 parts, 0.4 mm nozzle, 0.16 mm layers, PLA or PETG, about 4.5 h for the case and test print on a Bambu Lab P1S
 - **Status:** design verified in software only (volume interference and motion checks, STEP re-import). A physical print and fit test on a real board has not been done yet.
 
 ## Quick start

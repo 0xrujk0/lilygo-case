@@ -71,10 +71,10 @@ The contacts have measured bases of **11 × 12 mm**. The total thickness of the 
 
 **On a P1S, open the 3MF in Bambu Studio as a project.** It contains two plates and all editable objects with their print orientations and supports. It is set for a 0.4 mm nozzle, a Textured PEI Plate, Bambu PLA Matte and the 0.16mm Optimal profile (0.16 mm layers, 0.20 mm first layer, three walls, 20 % Gyroid infill). Slice it in Bambu Studio and adjust filament and profile to your needs. [P1S project](../export/LILYGO-P10-Bambu-P1S-0.4.3mf)
 
-| Plate | Parts |
-|---|---|
-| 01 – Test print | Base, bridge, RST and both contact clips. |
-| 02 – P10 case | Frame, back, lid, well, guide, three keys, four PCB clips and both contact clips. |
+| Plate | Parts | Print time (Bambu Studio) |
+|---|---|---:|
+| 01 – Test print | Base, bridge, RST and both contact clips. | 32 min 28 s |
+| 02 – P10 case | Frame, back, lid, well, guide, three keys, four PCB clips and both contact clips. | 3 h 56 min |
 
 For the contact test, print plate 1 on its own. The base is about **36 × 37.7 × 19.03 mm**. Add the bridge, the RST key and the + and − clips. Assembly needs six ST 2 × 6 mm screws, which you can reuse on the case afterwards. Insert both plates with their raised ears, fit the clips and try pressing and release. The marks next to the negative contact show the free, seated and insertion positions of the spring. The longest mark shows the position with the cell. On the test mandrel of the key, check the 0.22 mm rest clearance and the travel of 0.46 mm to the stop. Electrical switching is tested with the board. [Coupon files](../export/test-print)
 
